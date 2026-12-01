@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Infrastructure orchestration from local to your cloud
+The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
 
 [![x-cmd/install — encore Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/encore.svg)](https://x-cmd.com/install/encore)
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,757 · **Forks**: 664 · **Open issues**: 446 · **Contributors**: 116
+- **Stars**: 12,758 · **Forks**: 664 · **Open issues**: 446 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 174 · **Merged PRs**: 1861 · **Open PRs**: 89 · **Closed issues**: 373 · **Open issues**: 73 · **Commits**: 2303
+- **Releases**: 174 · **Merged PRs**: 1861 · **Open PRs**: 91 · **Closed issues**: 373 · **Open issues**: 73 · **Commits**: 2303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 14 | 21 | 0 | 3 | 10 |
-| last60d | 2026-10-01 | 5 | 38 | 31 | 4 | 8 | 50 |
-| 90d | 2026-09-01 | 5 | 59 | 35 | 5 | 10 | 64 |
-| last180d | 2026-06-03 | 16 | 109 | 46 | 11 | 15 | 126 |
-| 360d | 2025-12-05 | 48 | 294 | 63 | 39 | 21 | 310 |
-| last720d | 2024-12-10 | 100 | 603 | 81 | 175 | 51 | 642 |
+| 30d | 2026-11-01 | 2 | 14 | 23 | 0 | 3 | 10 |
+| last60d | 2026-10-02 | 4 | 38 | 33 | 4 | 8 | 50 |
+| 90d | 2026-09-02 | 5 | 50 | 37 | 4 | 10 | 64 |
+| last180d | 2026-06-04 | 15 | 108 | 48 | 11 | 15 | 126 |
+| 360d | 2025-12-06 | 48 | 294 | 65 | 39 | 21 | 310 |
+| last720d | 2024-12-11 | 100 | 601 | 83 | 174 | 51 | 638 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:11:24Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:43Z._

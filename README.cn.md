@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Infrastructure orchestration from local to your cloud
+The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
 
 [![x-cmd/install — encore Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/encore.svg?lang=zh)](https://x-cmd.com/install/encore)
 
@@ -47,22 +47,22 @@ x install encore
 
 ## 流行度
 
-- **Star**: 12,757 · **Fork**: 664 · **开放 issue**: 446 · **贡献者**: 116
+- **Star**: 12,758 · **Fork**: 664 · **开放 issue**: 446 · **贡献者**: 116
 
 ## 累计统计
 
-- **发布数**: 174 · **已合并 PR**: 1861 · **开放 PR**: 89 · **已关闭 issue**: 373 · **开放 issue**: 73 · **提交数**: 2303
+- **发布数**: 174 · **已合并 PR**: 1861 · **开放 PR**: 91 · **已关闭 issue**: 373 · **开放 issue**: 73 · **提交数**: 2303
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 14 | 21 | 0 | 3 | 10 |
-| last60d | 2026-10-01 | 5 | 38 | 31 | 4 | 8 | 50 |
-| 90d | 2026-09-01 | 5 | 59 | 35 | 5 | 10 | 64 |
-| last180d | 2026-06-03 | 16 | 109 | 46 | 11 | 15 | 126 |
-| 360d | 2025-12-05 | 48 | 294 | 63 | 39 | 21 | 310 |
-| last720d | 2024-12-10 | 100 | 603 | 81 | 175 | 51 | 642 |
+| 30d | 2026-11-01 | 2 | 14 | 23 | 0 | 3 | 10 |
+| last60d | 2026-10-02 | 4 | 38 | 33 | 4 | 8 | 50 |
+| 90d | 2026-09-02 | 5 | 50 | 37 | 4 | 10 | 64 |
+| last180d | 2026-06-04 | 15 | 108 | 48 | 11 | 15 | 126 |
+| 360d | 2025-12-06 | 48 | 294 | 65 | 39 | 21 | 310 |
+| last720d | 2024-12-11 | 100 | 601 | 83 | 174 | 51 | 638 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ encore 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:11:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:50:44Z._
