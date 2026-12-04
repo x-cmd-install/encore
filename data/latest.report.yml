@@ -1,5 +1,5 @@
 about:
-  description: "The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account."
+  description: "Encore lets AI agents ship to production safely, at scale, in your own cloud."
   license: MPL-2.0
   homepage: https://encore.dev
   head: 5a6f299
@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.58.10"
   latestRelease: "v1.58.10"
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:38:47Z
+  collectedAt: 2026-12-04T02:31:13Z
 timeline:
   created: 2021-02-17
   lastCommit: 2026-12-02
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-23
   lastPrerelease: 
 popularity:
-  star: 12765
+  star: 12774
   watcher: 65
   fork: 665
   release: 174
   contributor: 117
-  pullRequest: 2101
+  pullRequest: 2105
   issue: 447
 language:
   Go: 4532457
@@ -36,31 +36,31 @@ language:
 totalBytes: 7773747
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 2
     mergedPR: 16
-    openPR: 18
+    openPR: 22
     closedIssue: 0
     openIssue: 4
     commit: 13
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 4
-    mergedPR: 42
+    mergedPR: 41
     openPR: 28
     closedIssue: 2
     openIssue: 8
     commit: 55
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 5
     mergedPR: 52
-    openPR: 33
+    openPR: 32
     closedIssue: 4
     openIssue: 11
     commit: 69
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 15
     mergedPR: 112
     openPR: 44
@@ -68,21 +68,21 @@ recent:
     openIssue: 16
     commit: 131
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 48
-    mergedPR: 296
+    mergedPR: 294
     openPR: 61
     closedIssue: 38
     openIssue: 22
     commit: 315
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 100
-    mergedPR: 603
+    mergedPR: 602
     openPR: 79
     closedIssue: 174
     openIssue: 52
-    commit: 640
+    commit: 639
 total:
   release: 174
   mergedPR: 1866
@@ -92,7 +92,7 @@ total:
   commit: 2308
 ---
 path: /home/runner/.x-repo/github.com/encoredev/encore
-collectedAt: 2026-12-03T00:38:52Z
+collectedAt: 2026-12-04T02:31:17Z
 loc:
   Go:
     code: 160136
