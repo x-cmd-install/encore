@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
+Encore lets AI agents ship to production safely, at scale, in your own cloud.
 
 [![x-cmd/install — encore Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/encore.svg)](https://x-cmd.com/install/encore)
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,765 · **Forks**: 665 · **Open issues**: 447 · **Contributors**: 117
+- **Stars**: 12,774 · **Forks**: 665 · **Open issues**: 447 · **Contributors**: 117
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 16 | 18 | 0 | 4 | 13 |
-| last60d | 2026-10-04 | 4 | 42 | 28 | 2 | 8 | 55 |
-| 90d | 2026-09-04 | 5 | 52 | 33 | 4 | 11 | 69 |
-| last180d | 2026-06-06 | 15 | 112 | 44 | 11 | 16 | 131 |
-| 360d | 2025-12-08 | 48 | 296 | 61 | 38 | 22 | 315 |
-| last720d | 2024-12-13 | 100 | 603 | 79 | 174 | 52 | 640 |
+| 30d | 2026-11-04 | 2 | 16 | 22 | 0 | 4 | 13 |
+| last60d | 2026-10-05 | 4 | 41 | 28 | 2 | 8 | 55 |
+| 90d | 2026-09-05 | 5 | 52 | 32 | 4 | 11 | 69 |
+| last180d | 2026-06-07 | 15 | 112 | 44 | 11 | 16 | 131 |
+| 360d | 2025-12-09 | 48 | 294 | 61 | 38 | 22 | 315 |
+| last720d | 2024-12-14 | 100 | 602 | 79 | 174 | 52 | 639 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:39:15Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:31:39Z._

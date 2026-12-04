@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
+Encore lets AI agents ship to production safely, at scale, in your own cloud.
 
 [![x-cmd/install — encore Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/encore.svg?lang=zh)](https://x-cmd.com/install/encore)
 
@@ -47,7 +47,7 @@ x install encore
 
 ## 流行度
 
-- **Star**: 12,765 · **Fork**: 665 · **开放 issue**: 447 · **贡献者**: 117
+- **Star**: 12,774 · **Fork**: 665 · **开放 issue**: 447 · **贡献者**: 117
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install encore
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 16 | 18 | 0 | 4 | 13 |
-| last60d | 2026-10-04 | 4 | 42 | 28 | 2 | 8 | 55 |
-| 90d | 2026-09-04 | 5 | 52 | 33 | 4 | 11 | 69 |
-| last180d | 2026-06-06 | 15 | 112 | 44 | 11 | 16 | 131 |
-| 360d | 2025-12-08 | 48 | 296 | 61 | 38 | 22 | 315 |
-| last720d | 2024-12-13 | 100 | 603 | 79 | 174 | 52 | 640 |
+| 30d | 2026-11-04 | 2 | 16 | 22 | 0 | 4 | 13 |
+| last60d | 2026-10-05 | 4 | 41 | 28 | 2 | 8 | 55 |
+| 90d | 2026-09-05 | 5 | 52 | 32 | 4 | 11 | 69 |
+| last180d | 2026-06-07 | 15 | 112 | 44 | 11 | 16 | 131 |
+| 360d | 2025-12-09 | 48 | 294 | 61 | 38 | 22 | 315 |
+| last720d | 2024-12-14 | 100 | 602 | 79 | 174 | 52 | 639 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ encore 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:39:17Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:31:41Z._
