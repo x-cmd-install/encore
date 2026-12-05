@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.58.10` (2026-11-23)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 12,774 · **Forks**: 665 · **Open issues**: 447 · **Contributors**: 117
+- **Stars**: 12,779 · **Forks**: 665 · **Open issues**: 448 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 174 · **Merged PRs**: 1866 · **Open PRs**: 87 · **Closed issues**: 373 · **Open issues**: 74 · **Commits**: 2308
+- **Releases**: 174 · **Merged PRs**: 1867 · **Open PRs**: 87 · **Closed issues**: 374 · **Open issues**: 74 · **Commits**: 2310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 16 | 22 | 0 | 4 | 13 |
-| last60d | 2026-10-05 | 4 | 41 | 28 | 2 | 8 | 55 |
-| 90d | 2026-09-05 | 5 | 52 | 32 | 4 | 11 | 69 |
-| last180d | 2026-06-07 | 15 | 112 | 44 | 11 | 16 | 131 |
-| 360d | 2025-12-09 | 48 | 294 | 61 | 38 | 22 | 315 |
-| last720d | 2024-12-14 | 100 | 602 | 79 | 174 | 52 | 639 |
+| 30d | 2026-11-05 | 2 | 17 | 22 | 0 | 4 | 15 |
+| last60d | 2026-10-06 | 4 | 42 | 28 | 2 | 8 | 57 |
+| 90d | 2026-09-06 | 5 | 53 | 32 | 4 | 11 | 71 |
+| last180d | 2026-06-08 | 15 | 112 | 44 | 11 | 15 | 133 |
+| 360d | 2025-12-10 | 48 | 294 | 61 | 37 | 22 | 317 |
+| last720d | 2024-12-15 | 100 | 603 | 79 | 175 | 52 | 641 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:31:39Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:53:25Z._
