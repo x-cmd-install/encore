@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/encoredev/encore/releases/455316501",
-  "assets_url": "https://api.github.com/repos/encoredev/encore/releases/455316501/assets",
-  "upload_url": "https://uploads.github.com/repos/encoredev/encore/releases/455316501/assets{?name,label}",
-  "html_url": "https://github.com/encoredev/encore/releases/tag/v1.58.10",
-  "id": 455316501,
+  "url": "https://api.github.com/repos/encoredev/encore/releases/470330686",
+  "assets_url": "https://api.github.com/repos/encoredev/encore/releases/470330686/assets",
+  "upload_url": "https://uploads.github.com/repos/encoredev/encore/releases/470330686/assets{?name,label}",
+  "html_url": "https://github.com/encoredev/encore/releases/tag/v1.58.11",
+  "id": 470330686,
   "author": {
     "login": "encore-releaser[bot]",
     "id": 346054747,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOFEC8xs4bI5QV",
-  "tag_name": "v1.58.10",
-  "target_commitish": "94e12a29d2ca69b889f126d091c8bcddf49c7d2a",
-  "name": "v1.58.10 — Fixes and improvements",
+  "node_id": "RE_kwDOFEC8xs4cCK0-",
+  "tag_name": "v1.58.11",
+  "target_commitish": "a75e30b41a72cb364e1bf6d36c1cd16efca8ce93",
+  "name": "v1.58.11 — Fixes and improvements",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-23T10:02:26Z",
-  "updated_at": "2026-11-23T11:15:08Z",
-  "published_at": "2026-11-23T11:15:08Z",
+  "created_at": "2026-12-05T12:29:27Z",
+  "updated_at": "2026-12-05T13:08:42Z",
+  "published_at": "2026-12-05T13:08:42Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/encoredev/encore/tarball/v1.58.10",
-  "zipball_url": "https://api.github.com/repos/encoredev/encore/zipball/v1.58.10",
-  "body": "## What's Changed\n* runtimes: fix memory leak when internal call fails validation by @kutysam in https://github.com/encoredev/encore/pull/2649\n* runtimes/js: let DummySocket typecheck against newer @types/node by @fredr in https://github.com/encoredev/encore/pull/2659\n* runtimes/core: support CHAR(n) columns in sqldb by @fredr in https://github.com/encoredev/encore/pull/2660\n\n## New Contributors\n* @kutysam made their first contribution in https://github.com/encoredev/encore/pull/2649\n\n**Full Changelog**: https://github.com/encoredev/encore/compare/v1.58.9...v1.58.10",
+  "tarball_url": "https://api.github.com/repos/encoredev/encore/tarball/v1.58.11",
+  "zipball_url": "https://api.github.com/repos/encoredev/encore/zipball/v1.58.11",
+  "body": "## What's Changed\n* v2/internals/scan: parse each file in full in the scan workers by @twindebank in https://github.com/encoredev/encore/pull/2663\n* cli/daemon/run: return freed memory to the OS after each build by @twindebank in https://github.com/encoredev/encore/pull/2664\n* cli/daemon/dash: build the app status only when a dashboard tab is open by @twindebank in https://github.com/encoredev/encore/pull/2662\n* cli/daemon/engine/trace2/sqlite: write each trace upload in one transaction by @twindebank in https://github.com/encoredev/encore/pull/2661\n* cli/daemon/run: ignore go.work.sum changes in the file watcher by @twindebank in https://github.com/encoredev/encore/pull/2636\n* v2/compiler/build: speed up local builds by leaving out debug info, as go run does by @twindebank in https://github.com/encoredev/encore/pull/2669\n* v2/compiler/build: reuse cached go test results after a commit or branch switch by @twindebank in https://github.com/encoredev/encore/pull/2668\n* cli/daemon: fail encore check as soon as the app crashes, and show the error by @twindebank in https://github.com/encoredev/encore/pull/2667\n* cli/daemon/dash: cut the CPU the dashboard uses for each open tab by @twindebank in https://github.com/encoredev/encore/pull/2665\n* ci: keep a v1 branch at main by @eandre in https://github.com/encoredev/encore/pull/2683\n* runtimes/go: read call metadata on a gateway from verified callers by @eandre in https://github.com/encoredev/encore/pull/2684\n\n\n**Full Changelog**: https://github.com/encoredev/encore/compare/v1.58.10...v1.58.11",
   "mentions_count": 2
 }
