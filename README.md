@@ -14,12 +14,12 @@ x install encore
 
 ## Code insight
 
-Total: **878,304** lines of code across **2725** files in the top 5 languages.
+Total: **878,397** lines of code across **2725** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 700,169 | 20,408 | 57,675 | 1675 |
-| Go | 69,660 | 12,487 | 8,955 | 414 |
+| Rust | 700,261 | 20,416 | 57,680 | 1675 |
+| Go | 69,661 | 12,488 | 8,956 | 414 |
 | Python | 44,774 | 1,081 | 7,211 | 216 |
 | TypeScript | 36,179 | 9,520 | 3,641 | 218 |
 | Json | 9,250 | 0 | 20 | 202 |
@@ -42,27 +42,55 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.0.3` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Latest**: `v2.0.6` (2026-12-09)
+- **Last commit**: 2026-12-10
+- **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 12,792 · **Forks**: 666 · **Open issues**: 448 · **Contributors**: 117
+- **Stars**: 12,809 · **Forks**: 670 · **Open issues**: 450 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 1875 · **Open PRs**: 0 · **Closed issues**: 374 · **Open issues**: 74 · **Commits**: 2318
+- **Releases**: 182 · **Merged PRs**: 1886 · **Open PRs**: 4 · **Closed issues**: 437 · **Open issues**: 13 · **Commits**: 2328
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 23 | 0 | 0 | 4 | 15 |
-| last60d | 2026-10-10 | 7 | 44 | 0 | 1 | 8 | 51 |
-| 90d | 2026-09-10 | 8 | 57 | 0 | 4 | 9 | 73 |
-| last180d | 2026-06-12 | 17 | 111 | 0 | 11 | 14 | 131 |
-| 360d | 2025-12-14 | 48 | 298 | 0 | 37 | 22 | 317 |
-| last720d | 2024-12-19 | 100 | 604 | 0 | 174 | 51 | 643 |
+| 30d | 2026-11-10 | 10 | 32 | 4 | 5 | 1 | 25 |
+| last60d | 2026-10-11 | 12 | 55 | 4 | 9 | 2 | 61 |
+| 90d | 2026-09-11 | 13 | 68 | 4 | 12 | 3 | 83 |
+| last180d | 2026-06-13 | 22 | 122 | 4 | 23 | 4 | 141 |
+| 360d | 2025-12-15 | 53 | 309 | 4 | 55 | 5 | 327 |
+| last720d | 2024-12-20 | 100 | 611 | 4 | 216 | 11 | 652 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [encore-aarch64-apple-darwin.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz) | 72.0 MiB | `native/darwin/arm64` |
+| [encore-aarch64-apple-darwin.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz.sha256) | 64 B | `native/darwin/arm64` |
+| [encore-aarch64-unknown-linux-gnu.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz) | 75.0 MiB | `native/linux/arm64/glibc` |
+| [encore-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz.sha256) | 64 B | `native/linux/arm64/glibc` |
+| [encore-x86_64-apple-darwin.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz) | 76.5 MiB | `native/darwin/x64` |
+| [encore-x86_64-apple-darwin.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz.sha256) | 64 B | `native/darwin/x64` |
+| [encore-x86_64-pc-windows-msvc.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz) | 77.0 MiB | `native/win/x64` |
+| [encore-x86_64-pc-windows-msvc.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz.sha256) | 64 B | `native/win/x64` |
+| [encore-x86_64-unknown-linux-gnu.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz) | 78.0 MiB | `native/linux/x64/glibc` |
+| [encore-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz.sha256) | 64 B | `native/linux/x64/glibc` |
+| [encore.dev-framework-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-framework-2.0.6.tgz) | 106.3 KiB | `native/unknown` |
+| [encore.dev-framework-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-framework-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore.dev-frontend-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-frontend-2.0.6.tgz) | 27.2 KiB | `native/unknown` |
+| [encore.dev-frontend-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-frontend-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore.dev-sdk-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-sdk-2.0.6.tgz) | 709.2 KiB | `native/unknown` |
+| [encore.dev-sdk-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-sdk-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore_dev-2.0.6-py3-none-any.whl](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6-py3-none-any.whl) | 307.6 KiB | `other` |
+| [encore_dev-2.0.6-py3-none-any.whl.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6-py3-none-any.whl.sha256) | 64 B | `other` |
+| [encore_dev-2.0.6.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6.tar.gz) | 271.8 KiB | `native/unknown` |
+| [encore_dev-2.0.6.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6.tar.gz.sha256) | 64 B | `other` |
+| [rust-sdk.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/rust-sdk.tar.gz) | 2.6 MiB | `native/unknown` |
+| [rust-sdk.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/rust-sdk.tar.gz.sha256) | 64 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +101,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:33:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:21:26Z._

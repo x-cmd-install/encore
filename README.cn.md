@@ -14,12 +14,12 @@ x install encore
 
 ## 代码洞察
 
-合计: **878,304** 行代码（覆盖前 5 种语言、共 **2725** 个文件）。
+合计: **878,397** 行代码（覆盖前 5 种语言、共 **2725** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 700,169 | 20,408 | 57,675 | 1675 |
-| Go | 69,660 | 12,487 | 8,955 | 414 |
+| Rust | 700,261 | 20,416 | 57,680 | 1675 |
+| Go | 69,661 | 12,488 | 8,956 | 414 |
 | Python | 44,774 | 1,081 | 7,211 | 216 |
 | TypeScript | 36,179 | 9,520 | 3,641 | 218 |
 | Json | 9,250 | 0 | 20 | 202 |
@@ -42,27 +42,55 @@ x install encore
 
 ## 发布
 
-- **最新版本**: `v2.0.3` (2026-12-09)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v2.0.6` (2026-12-09)
+- **最近提交**: 2026-12-10
+- **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 12,792 · **Fork**: 666 · **开放 issue**: 448 · **贡献者**: 117
+- **Star**: 12,809 · **Fork**: 670 · **开放 issue**: 450 · **贡献者**: 117
 
 ## 累计统计
 
-- **发布数**: 177 · **已合并 PR**: 1875 · **开放 PR**: 0 · **已关闭 issue**: 374 · **开放 issue**: 74 · **提交数**: 2318
+- **发布数**: 182 · **已合并 PR**: 1886 · **开放 PR**: 4 · **已关闭 issue**: 437 · **开放 issue**: 13 · **提交数**: 2328
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 5 | 23 | 0 | 0 | 4 | 15 |
-| last60d | 2026-10-10 | 7 | 44 | 0 | 1 | 8 | 51 |
-| 90d | 2026-09-10 | 8 | 57 | 0 | 4 | 9 | 73 |
-| last180d | 2026-06-12 | 17 | 111 | 0 | 11 | 14 | 131 |
-| 360d | 2025-12-14 | 48 | 298 | 0 | 37 | 22 | 317 |
-| last720d | 2024-12-19 | 100 | 604 | 0 | 174 | 51 | 643 |
+| 30d | 2026-11-10 | 10 | 32 | 4 | 5 | 1 | 25 |
+| last60d | 2026-10-11 | 12 | 55 | 4 | 9 | 2 | 61 |
+| 90d | 2026-09-11 | 13 | 68 | 4 | 12 | 3 | 83 |
+| last180d | 2026-06-13 | 22 | 122 | 4 | 23 | 4 | 141 |
+| 360d | 2025-12-15 | 53 | 309 | 4 | 55 | 5 | 327 |
+| last720d | 2024-12-20 | 100 | 611 | 4 | 216 | 11 | 652 |
+
+## Release 资产
+
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [encore-aarch64-apple-darwin.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz) | 72.0 MiB | `native/darwin/arm64` |
+| [encore-aarch64-apple-darwin.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz.sha256) | 64 B | `native/darwin/arm64` |
+| [encore-aarch64-unknown-linux-gnu.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz) | 75.0 MiB | `native/linux/arm64/glibc` |
+| [encore-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz.sha256) | 64 B | `native/linux/arm64/glibc` |
+| [encore-x86_64-apple-darwin.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz) | 76.5 MiB | `native/darwin/x64` |
+| [encore-x86_64-apple-darwin.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz.sha256) | 64 B | `native/darwin/x64` |
+| [encore-x86_64-pc-windows-msvc.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz) | 77.0 MiB | `native/win/x64` |
+| [encore-x86_64-pc-windows-msvc.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz.sha256) | 64 B | `native/win/x64` |
+| [encore-x86_64-unknown-linux-gnu.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz) | 78.0 MiB | `native/linux/x64/glibc` |
+| [encore-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz.sha256) | 64 B | `native/linux/x64/glibc` |
+| [encore.dev-framework-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-framework-2.0.6.tgz) | 106.3 KiB | `native/unknown` |
+| [encore.dev-framework-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-framework-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore.dev-frontend-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-frontend-2.0.6.tgz) | 27.2 KiB | `native/unknown` |
+| [encore.dev-frontend-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-frontend-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore.dev-sdk-2.0.6.tgz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-sdk-2.0.6.tgz) | 709.2 KiB | `native/unknown` |
+| [encore.dev-sdk-2.0.6.tgz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-sdk-2.0.6.tgz.sha256) | 64 B | `other` |
+| [encore_dev-2.0.6-py3-none-any.whl](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6-py3-none-any.whl) | 307.6 KiB | `other` |
+| [encore_dev-2.0.6-py3-none-any.whl.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6-py3-none-any.whl.sha256) | 64 B | `other` |
+| [encore_dev-2.0.6.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6.tar.gz) | 271.8 KiB | `native/unknown` |
+| [encore_dev-2.0.6.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/encore_dev-2.0.6.tar.gz.sha256) | 64 B | `other` |
+| [rust-sdk.tar.gz](https://github.com/encoredev/encore/releases/download/v2.0.6/rust-sdk.tar.gz) | 2.6 MiB | `native/unknown` |
+| [rust-sdk.tar.gz.sha256](https://github.com/encoredev/encore/releases/download/v2.0.6/rust-sdk.tar.gz.sha256) | 64 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +101,4 @@ encore 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T13:33:23Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:21:28Z._
