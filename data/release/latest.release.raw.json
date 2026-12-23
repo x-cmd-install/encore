@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 75462519,
       "digest": "sha256:daafcae43a7344e53952ab0c98cd94d029a1148a202cc2dc1f350683399edd7e",
-      "download_count": 42,
+      "download_count": 45,
       "created_at": "2026-12-09T18:05:15Z",
       "updated_at": "2026-12-09T18:05:18Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:f3a7fa4e8b612943cc606a14483347b5c006583dff8291b9fb077c174390d649",
-      "download_count": 25,
+      "download_count": 28,
       "created_at": "2026-12-09T18:05:18Z",
       "updated_at": "2026-12-09T18:05:19Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 78601272,
       "digest": "sha256:4c26fb0ef48b137c1b2f51a94a2692d3c3445682f87ee33eaf790c84455a4694",
-      "download_count": 81,
+      "download_count": 85,
       "created_at": "2026-12-09T18:05:25Z",
       "updated_at": "2026-12-09T18:05:28Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:c2c355b7387057ab7786f2b96762be9e2a035bbee203b1827b4b1496d6d627cc",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-09T18:05:28Z",
       "updated_at": "2026-12-09T18:05:29Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:eb7137b03804f6099df5e9adcdc3777ab1f76dae0fa5c9c881ebd5e5307a20cb",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-09T18:05:23Z",
       "updated_at": "2026-12-09T18:05:24Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-apple-darwin.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 81788002,
       "digest": "sha256:024c1ecb79620bad77cfa4be5deaa94c67ee3052217bef5028052d9946a4f63a",
-      "download_count": 309,
+      "download_count": 376,
       "created_at": "2026-12-09T18:05:29Z",
       "updated_at": "2026-12-09T18:05:33Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:311ce881847ddf06eb5da128c6321495bf66fd5bf078cf6e63c395e757d989c1",
-      "download_count": 134,
+      "download_count": 155,
       "created_at": "2026-12-09T18:05:33Z",
       "updated_at": "2026-12-09T18:05:34Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz.sha256"
