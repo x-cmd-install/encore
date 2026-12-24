@@ -14,15 +14,15 @@ x install encore
 
 ## Code insight
 
-Total: **902,819** lines of code across **2739** files in the top 5 languages.
+Total: **902,984** lines of code across **2739** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 725,281 | 22,945 | 59,071 | 1686 |
+| Rust | 725,283 | 22,945 | 59,071 | 1686 |
 | Go | 66,516 | 12,209 | 8,263 | 401 |
 | Python | 45,352 | 1,117 | 7,323 | 217 |
 | TypeScript | 36,376 | 9,433 | 3,635 | 223 |
-| Json | 12,914 | 0 | 26 | 212 |
+| Json | 12,918 | 0 | 26 | 212 |
 
 ## OpenSSF Scorecard
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.1.0-nightly.20261223` (2026-12-11)
-- **Last commit**: 2026-12-22
+- **Latest**: `v2.1.0-nightly.20261224` (2026-12-11)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 12,869 · **Forks**: 671 · **Open issues**: 453 · **Contributors**: 119
+- **Stars**: 12,870 · **Forks**: 672 · **Open issues**: 453 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 2061 · **Open PRs**: 10 · **Closed issues**: 449 · **Open issues**: 4 · **Commits**: 2533
+- **Releases**: 191 · **Merged PRs**: 2063 · **Open PRs**: 11 · **Closed issues**: 449 · **Open issues**: 4 · **Commits**: 2535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 17 | 198 | 10 | 4 | 2 | 225 |
-| last60d | 2026-10-24 | 18 | 223 | 10 | 7 | 2 | 248 |
-| 90d | 2026-09-24 | 21 | 241 | 10 | 16 | 2 | 286 |
-| last180d | 2026-06-26 | 30 | 293 | 10 | 25 | 2 | 342 |
-| 360d | 2025-12-28 | 60 | 475 | 10 | 61 | 2 | 526 |
-| last720d | 2025-01-02 | 100 | 786 | 10 | 218 | 4 | 854 |
+| 30d | 2026-11-24 | 17 | 197 | 11 | 4 | 2 | 227 |
+| last60d | 2026-10-25 | 19 | 225 | 11 | 7 | 2 | 250 |
+| 90d | 2026-09-25 | 22 | 243 | 11 | 16 | 2 | 288 |
+| last180d | 2026-06-27 | 30 | 295 | 11 | 25 | 2 | 344 |
+| 360d | 2025-12-29 | 61 | 477 | 11 | 60 | 2 | 528 |
+| last720d | 2025-01-03 | 100 | 788 | 11 | 216 | 4 | 856 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:44:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:18:19Z._
