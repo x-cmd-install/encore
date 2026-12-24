@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 75462519,
       "digest": "sha256:daafcae43a7344e53952ab0c98cd94d029a1148a202cc2dc1f350683399edd7e",
-      "download_count": 45,
+      "download_count": 48,
       "created_at": "2026-12-09T18:05:15Z",
       "updated_at": "2026-12-09T18:05:18Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:f3a7fa4e8b612943cc606a14483347b5c006583dff8291b9fb077c174390d649",
-      "download_count": 28,
+      "download_count": 30,
       "created_at": "2026-12-09T18:05:18Z",
       "updated_at": "2026-12-09T18:05:19Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-apple-darwin.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 78601272,
       "digest": "sha256:4c26fb0ef48b137c1b2f51a94a2692d3c3445682f87ee33eaf790c84455a4694",
-      "download_count": 85,
+      "download_count": 92,
       "created_at": "2026-12-09T18:05:25Z",
       "updated_at": "2026-12-09T18:05:28Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:c2c355b7387057ab7786f2b96762be9e2a035bbee203b1827b4b1496d6d627cc",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-12-09T18:05:28Z",
       "updated_at": "2026-12-09T18:05:29Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 80720673,
       "digest": "sha256:ed33565706d7c593a4e29cea952da8ba3622f7d7c9dd6a03887ec62f89fece37",
-      "download_count": 44,
+      "download_count": 48,
       "created_at": "2026-12-09T18:05:34Z",
       "updated_at": "2026-12-09T18:05:38Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:f980896598f40648930da7aaa82ccafc09b0275240b739c16d9ba8bb56e2f246",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-12-09T18:05:39Z",
       "updated_at": "2026-12-09T18:05:39Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-pc-windows-msvc.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 81788002,
       "digest": "sha256:024c1ecb79620bad77cfa4be5deaa94c67ee3052217bef5028052d9946a4f63a",
-      "download_count": 376,
+      "download_count": 429,
       "created_at": "2026-12-09T18:05:29Z",
       "updated_at": "2026-12-09T18:05:33Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:311ce881847ddf06eb5da128c6321495bf66fd5bf078cf6e63c395e757d989c1",
-      "download_count": 155,
+      "download_count": 164,
       "created_at": "2026-12-09T18:05:33Z",
       "updated_at": "2026-12-09T18:05:34Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 108897,
       "digest": "sha256:632ad5d09492bdda955d796553e7543fd1e2db6ce04fda17ad3ab469ffb31cfb",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-09T18:05:42Z",
       "updated_at": "2026-12-09T18:05:42Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-framework-2.0.6.tgz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 726256,
       "digest": "sha256:6329323b65b0215a85932f6d266f3e673ec25c2abd1053a1042aeac7bfcd0136",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-09T18:05:40Z",
       "updated_at": "2026-12-09T18:05:40Z",
       "browser_download_url": "https://github.com/encoredev/encore/releases/download/v2.0.6/encore.dev-sdk-2.0.6.tgz"
