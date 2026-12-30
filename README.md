@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,887 · **Forks**: 674 · **Open issues**: 453 · **Contributors**: 119
+- **Stars**: 12,892 · **Forks**: 673 · **Open issues**: 453 · **Contributors**: 119
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 17 | 196 | 13 | 4 | 2 | 0 |
-| last60d | 2026-10-30 | 19 | 215 | 13 | 7 | 2 | 0 |
-| 90d | 2026-09-30 | 22 | 240 | 13 | 16 | 2 | 0 |
-| last180d | 2026-07-02 | 30 | 289 | 13 | 25 | 2 | 0 |
-| 360d | 2026-01-03 | 61 | 474 | 13 | 58 | 2 | 0 |
-| last720d | 2025-01-08 | 100 | 782 | 13 | 211 | 4 | 853 |
+| 30d | 2026-11-30 | 17 | 196 | 13 | 4 | 2 | 226 |
+| last60d | 2026-10-31 | 19 | 215 | 13 | 7 | 2 | 240 |
+| 90d | 2026-10-01 | 22 | 239 | 13 | 16 | 2 | 283 |
+| last180d | 2026-07-03 | 30 | 288 | 13 | 25 | 2 | 337 |
+| 360d | 2026-01-04 | 61 | 473 | 13 | 58 | 2 | 524 |
+| last720d | 2025-01-09 | 100 | 780 | 13 | 210 | 4 | 849 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:06:20Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:41:26Z._
