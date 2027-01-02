@@ -14,11 +14,11 @@ x install encore
 
 ## Code insight
 
-Total: **902,984** lines of code across **2739** files in the top 5 languages.
+Total: **902,987** lines of code across **2739** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 725,283 | 22,945 | 59,071 | 1686 |
+| Rust | 725,286 | 22,945 | 59,071 | 1686 |
 | Go | 66,516 | 12,209 | 8,263 | 401 |
 | Python | 45,352 | 1,117 | 7,323 | 217 |
 | TypeScript | 36,376 | 9,433 | 3,635 | 223 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.1.0-nightly.20261224` (2026-12-11)
-- **Last commit**: 2026-12-23
+- **Latest**: `v2.1.0-nightly.20270102` (2026-12-11)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 22
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 2063 · **Open PRs**: 14 · **Closed issues**: 448 · **Open issues**: 5 · **Commits**: 2535
+- **Releases**: 192 · **Merged PRs**: 2064 · **Open PRs**: 13 · **Closed issues**: 448 · **Open issues**: 5 · **Commits**: 2539
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 17 | 196 | 14 | 3 | 3 | 226 |
-| last60d | 2026-11-02 | 19 | 214 | 14 | 7 | 3 | 240 |
-| 90d | 2026-10-03 | 21 | 239 | 14 | 15 | 3 | 283 |
-| last180d | 2026-07-05 | 30 | 288 | 14 | 25 | 3 | 337 |
-| 360d | 2026-01-06 | 61 | 471 | 14 | 56 | 3 | 524 |
-| last720d | 2025-01-11 | 100 | 775 | 14 | 206 | 5 | 831 |
+| 30d | 2026-12-03 | 18 | 197 | 13 | 3 | 3 | 230 |
+| last60d | 2026-11-03 | 20 | 214 | 13 | 7 | 3 | 244 |
+| 90d | 2026-10-04 | 22 | 240 | 13 | 13 | 3 | 287 |
+| last180d | 2026-07-06 | 31 | 289 | 13 | 25 | 3 | 341 |
+| 360d | 2026-01-07 | 62 | 471 | 13 | 56 | 3 | 528 |
+| last720d | 2025-01-12 | 100 | 776 | 13 | 206 | 5 | 835 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for encore lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:06Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:27:07Z._
